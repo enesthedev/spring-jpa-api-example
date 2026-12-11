@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Spring JPA API Example logo">
+  <title>Spring JPA API Example logo</title>
+  <rect width="256" height="256" rx="56" fill="#1f2937"/>
+  <g fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 62H96Q78 62 78 80V108Q78 128 58 128Q78 128 78 148V176Q78 194 96 194H104"/>
+    <path d="M152 62H160Q178 62 178 80V108Q178 128 198 128Q178 128 178 148V176Q178 194 160 194H152"/>
+  </g>
+  <circle cx="128" cy="128" r="20" fill="#ffffff"/>
+</svg>
